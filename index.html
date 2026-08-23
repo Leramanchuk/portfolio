@@ -264,8 +264,8 @@
         padding-bottom: 2.1rem;
       }
       .brand {
-        font-size: clamp(2rem, 11.8vw, 2.65rem);
-        letter-spacing: -0.05em;
+        font-size: clamp(1.9rem, 10.2vw, 2.5rem);
+        letter-spacing: -0.055em;
         line-height: 0.92;
       }
       .hero-lead { font-size: 0.95rem; }
@@ -283,9 +283,12 @@
       letter-spacing: -0.045em;
       margin-bottom: 0.9rem;
       max-width: 100%;
-      overflow-wrap: anywhere;
     }
-    .brand span { color: var(--accent); display: inline-block; }
+    .brand span {
+      color: var(--accent);
+      display: inline-block;
+      white-space: nowrap;
+    }
     .hero h1 {
       font-family: Syne, sans-serif;
       font-weight: 700;
@@ -637,10 +640,6 @@
       #contact {
         scroll-margin-top: 18vh;
       }
-      /* запас снизу, чтобы #contact можно было доскроллить в зону видимости */
-      #site-footer {
-        padding-bottom: max(5rem, 28vh);
-      }
     }
 
     footer {
@@ -731,6 +730,89 @@
     @media (prefers-reduced-motion: reduce) {
       .side-nav { transition: none; }
     }
+
+    /* Mobile: быстрые ссылки + кнопка наверх */
+    .mobile-dock {
+      position: fixed;
+      left: 0.75rem;
+      right: 0.75rem;
+      bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+      z-index: 45;
+      display: none;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.4rem 0.4rem 0.55rem;
+      background: rgba(12, 13, 16, 0.88);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.28s ease, visibility 0.28s;
+    }
+    .mobile-dock.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .mobile-dock-links {
+      display: flex;
+      align-items: center;
+      gap: 0.15rem;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      flex: 1;
+      min-width: 0;
+    }
+    .mobile-dock-links::-webkit-scrollbar { display: none; }
+    .mobile-dock-links a {
+      flex: 0 0 auto;
+      padding: 0.55rem 0.65rem;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .mobile-dock-links a[aria-current="true"] { color: var(--accent); }
+    .mobile-dock-links a:hover { color: var(--ink); }
+    .to-top {
+      flex: 0 0 auto;
+      width: 2.55rem;
+      height: 2.55rem;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      font-size: 1rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+    .to-top:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    @media (max-width: 959px) {
+      .mobile-dock { display: flex; }
+      #projects, #hitfit, #gisty, #screens, #portraits, #about, #contact {
+        scroll-margin-top: 1rem;
+        scroll-margin-bottom: 5.5rem;
+      }
+      #site-footer {
+        padding-bottom: max(6.5rem, calc(28vh + env(safe-area-inset-bottom, 0px)));
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mobile-dock { transition: none; }
+    }
   </style>
 </head>
 <body>
@@ -744,6 +826,19 @@
     <a href="#portraits" data-i18n="nav.portraits">Портреты</a>
     <a href="#about" data-i18n="nav.about">Обо мне</a>
     <a class="side-top" href="#top" data-i18n="nav.top">Наверх</a>
+  </nav>
+
+  <nav class="mobile-dock" id="mobile-dock" data-i18n-aria="quickNavAria" aria-label="Быстрые ссылки" aria-hidden="true">
+    <div class="mobile-dock-links">
+      <a href="#projects" data-i18n="nav.projects">Проекты</a>
+      <a href="#hitfit">HitFit</a>
+      <a href="#gisty">Gisty</a>
+      <a href="#screens" data-i18n="nav.screens">Обои · виджеты</a>
+      <a href="#portraits" data-i18n="nav.portraits">Портреты</a>
+      <a href="#about" data-i18n="nav.about">Обо мне</a>
+      <a href="#contact" data-i18n="nav.contact">Контакты</a>
+    </div>
+    <button type="button" class="to-top" id="to-top" data-i18n-aria="nav.top" aria-label="Наверх">↑</button>
   </nav>
 
   <header class="hero" id="top">
@@ -1004,12 +1099,14 @@
       ru: {
         skip: "К проектам",
         sideNavAria: "Навигация по разделам",
+        quickNavAria: "Быстрые ссылки",
         mainNavAria: "Основная навигация",
         langAria: "Язык",
         "nav.projects": "Проекты",
         "nav.screens": "Обои · виджеты",
         "nav.portraits": "Портреты",
         "nav.about": "Обо мне",
+        "nav.contact": "Контакты",
         "nav.top": "Наверх",
         "hero.h1": "Content Manager & AI Creator",
         "hero.lead": "Текст, голос, motion и визуал для мобильных приложений.",
@@ -1089,12 +1186,14 @@
       en: {
         skip: "Skip to projects",
         sideNavAria: "Section navigation",
+        quickNavAria: "Quick links",
         mainNavAria: "Primary navigation",
         langAria: "Language",
         "nav.projects": "Projects",
         "nav.screens": "Wallpapers",
         "nav.portraits": "Portraits",
         "nav.about": "About",
+        "nav.contact": "Contact",
         "nav.top": "Top",
         "hero.h1": "Content Manager & AI Creator",
         "hero.lead": "Copy, voice, motion, and visuals for mobile apps.",
@@ -1533,26 +1632,45 @@
     });
 
     const sideNav = document.getElementById("side-nav");
+    const mobileDock = document.getElementById("mobile-dock");
+    const toTopBtn = document.getElementById("to-top");
     const heroEl = document.getElementById("top");
     const footerEl = document.getElementById("site-footer");
     const sideLinks = Array.from(sideNav.querySelectorAll('a[href^="#"]')).filter(
       (a) => !a.classList.contains("side-top")
     );
+    const dockLinks = mobileDock
+      ? Array.from(mobileDock.querySelectorAll(".mobile-dock-links a[href^='#']"))
+      : [];
     const sectionIds = ["projects", "hitfit", "gisty", "screens", "portraits", "about"];
 
     let pastHero = false;
     let nearFooter = false;
 
-    function syncSideNav() {
-      const show = pastHero && !nearFooter;
-      sideNav.classList.toggle("is-visible", show);
-      sideNav.setAttribute("aria-hidden", show ? "false" : "true");
+    function syncChrome() {
+      const showSide = pastHero && !nearFooter;
+      sideNav.classList.toggle("is-visible", showSide);
+      sideNav.setAttribute("aria-hidden", showSide ? "false" : "true");
+
+      if (mobileDock) {
+        const showDock = pastHero && !nearFooter;
+        mobileDock.classList.toggle("is-visible", showDock);
+        mobileDock.setAttribute("aria-hidden", showDock ? "false" : "true");
+      }
+    }
+
+    if (toTopBtn) {
+      toTopBtn.addEventListener("click", () => {
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        heroEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        history.pushState(null, "", "#top");
+      });
     }
 
     const heroWatcher = new IntersectionObserver(
       ([entry]) => {
         pastHero = !entry.isIntersecting;
-        syncSideNav();
+        syncChrome();
       },
       { threshold: 0, rootMargin: "0px" }
     );
@@ -1561,7 +1679,7 @@
     const footerWatcher = new IntersectionObserver(
       ([entry]) => {
         nearFooter = entry.isIntersecting;
-        syncSideNav();
+        syncChrome();
       },
       { threshold: 0, rootMargin: "80px 0px 0px 0px" }
     );
@@ -1574,11 +1692,15 @@
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
         if (!visible.length) return;
         const id = visible[0].target.id;
-        sideLinks.forEach((a) => {
-          const on = a.getAttribute("href") === `#${id}`;
-          if (on) a.setAttribute("aria-current", "true");
-          else a.removeAttribute("aria-current");
-        });
+        const mark = (links) => {
+          links.forEach((a) => {
+            const on = a.getAttribute("href") === `#${id}`;
+            if (on) a.setAttribute("aria-current", "true");
+            else a.removeAttribute("aria-current");
+          });
+        };
+        mark(sideLinks);
+        mark(dockLinks);
       },
       { rootMargin: "-28% 0px -55% 0px", threshold: [0, 0.1, 0.25, 0.5] }
     );
@@ -1586,6 +1708,22 @@
       const el = document.getElementById(id);
       if (el) sectionWatcher.observe(el);
     });
+
+    const contactEl = document.getElementById("contact");
+    if (contactEl && dockLinks.length) {
+      const contactWatcher = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting) return;
+          dockLinks.forEach((a) => {
+            const on = a.getAttribute("href") === "#contact";
+            if (on) a.setAttribute("aria-current", "true");
+            else a.removeAttribute("aria-current");
+          });
+        },
+        { rootMargin: "-40% 0px -40% 0px", threshold: 0.2 }
+      );
+      contactWatcher.observe(contactEl);
+    }
   </script>
 </body>
 </html>
