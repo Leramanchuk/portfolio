@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valeria Romanchuk — Content Manager &amp; AI Creator</title>
+  <meta name="description" content="Content manager и AI-креатор: motion и войсы HitFit, подкасты и тексты уроков Gisty, обои и виджеты, AI-портреты. Языки: RU, EN C1, DE B1." />
+  <meta name="author" content="Valeria Romanchuk" />
+  <meta name="theme-color" content="#08090b" />
+  <link rel="canonical" href="./" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Valeria Romanchuk — Content Manager &amp; AI Creator" />
+  <meta property="og:description" content="Проекты в приложениях: HitFit, Gisty, обои и виджеты, AI-портреты. Текст, голос, видео, визуал." />
+  <meta property="og:image" content="assets/hero/hero.png" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Valeria Romanchuk — Content Manager &amp; AI Creator" />
+  <meta name="twitter:description" content="Motion, войсы, уроки, screen kits, AI-визуал для мобильных продуктов." />
+  <meta name="twitter:image" content="assets/hero/hero.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Valeria Romanchuk",
+    "alternateName": "Валерия Романчук",
+    "jobTitle": "Content Manager & AI Creator",
+    "email": "mailto:morgunova.valeria234@gmail.com",
+    "url": "./",
+    "sameAs": [
+      "https://linkedin.com/in/valeria-romanchuk-a36174328",
+      "https://t.me/valer0ria"
+    ],
+    "knowsLanguage": ["ru", "en", "de"],
+    "description": "Content manager и AI-креатор: motion, войсы, тексты уроков и визуал для мобильных продуктов."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #08090b;
+      --surface: #12141a;
+      --ink: #f4f0e8;
+      --muted: #8f8a80;
+      --accent: #d4a35a;
+      --accent-hot: #e4b56e;
+      --line: rgba(244, 240, 232, 0.1);
+      --focus: #f0d9a8;
+      --rail: 9.5rem;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+    body {
+      font-family: Manrope, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; max-width: 100%; height: auto; }
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute; left: -999px; top: 0; z-index: 100;
+      background: var(--accent); color: #16130e;
+      padding: 0.75rem 1rem; font-weight: 600;
+    }
+    .skip:focus { left: 1rem; top: 1rem; }
+
+    .nav {
+      position: absolute; inset: 0 0 auto; z-index: 20;
+      display: flex; justify-content: flex-end; align-items: center;
+      padding: 1.4rem clamp(1.2rem, 4vw, 3rem);
+      gap: 1.35rem; flex-wrap: wrap;
+    }
+    .nav a {
+      font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase;
+      color: #f4f0e8;
+      text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.9),
+        0 0 18px rgba(0, 0, 0, 0.75),
+        0 0 2px rgba(0, 0, 0, 1);
+    }
+    .nav a:hover { color: var(--accent-hot); }
+    .lang {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.1rem;
+      margin-left: 0.25rem;
+      padding-left: 0.9rem;
+      border-left: 1px solid rgba(244, 240, 232, 0.22);
+    }
+    .lang button {
+      background: transparent;
+      border: 0;
+      color: rgba(244, 240, 232, 0.5);
+      font: inherit;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.35rem;
+      cursor: pointer;
+      text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.9),
+        0 0 18px rgba(0, 0, 0, 0.75);
+    }
+    .lang button:hover { color: var(--accent-hot); }
+    .lang button[aria-pressed="true"] {
+      color: var(--accent-hot);
+      font-weight: 600;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      background: #050607;
+      overflow: hidden;
+    }
+    /* Landscape 1920×1080: full-bleed cover, акцент на лице */
+    .hero-fill {
+      position: absolute; inset: 0; z-index: 0;
+      background-image: url("assets/hero/hero-atmosphere.webp");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: 55% 35%;
+      filter: blur(40px) brightness(0.36) saturate(1.08);
+      transform: scale(1.14);
+    }
+    .hero-person {
+      position: absolute; inset: 0; z-index: 1;
+      pointer-events: none; overflow: hidden;
+    }
+    .hero-person img {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+      /* Лицо ≈ 55% / 35% кадра */
+      object-position: 55% 32%;
+      transform: scale(1.12);
+      animation: heroDrift 22s ease-in-out alternate both;
+    }
+    @media (min-width: 768px) {
+      .hero-person img {
+        object-position: 54% 30%;
+        transform: scale(1.14);
+      }
+      .hero-fill {
+        background-position: 54% 30%;
+      }
+    }
+    @media (min-width: 1200px) {
+      .hero-person img {
+        object-position: 52% 28%;
+        transform: scale(1.16);
+      }
+    }
+    @keyframes heroDrift {
+      from { transform: scale(1.12); }
+      to { transform: scale(1.18); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-person img {
+        animation: none !important;
+        transform: scale(1.12);
+      }
+    }
+    .hero-blur {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 38%;
+      z-index: 2; pointer-events: none;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      mask-image: linear-gradient(to top, #000 0%, #000 40%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to top, #000 0%, #000 40%, transparent 100%);
+    }
+    .hero-shade {
+      position: absolute; inset: 0; z-index: 3; pointer-events: none;
+      background:
+        /* слева под бренд и лид */
+        linear-gradient(
+          95deg,
+          rgba(8, 9, 11, 0.92) 0%,
+          rgba(8, 9, 11, 0.72) 22%,
+          rgba(8, 9, 11, 0.28) 42%,
+          rgba(8, 9, 11, 0.08) 58%,
+          transparent 72%
+        ),
+        /* низ под копирайт */
+        linear-gradient(
+          to top,
+          rgba(8, 9, 11, 0.97) 0%,
+          rgba(8, 9, 11, 0.78) 18%,
+          rgba(8, 9, 11, 0.35) 36%,
+          rgba(8, 9, 11, 0.1) 52%,
+          transparent 68%
+        ),
+        /* верх справа — окно под навигацию */
+        linear-gradient(
+          to bottom left,
+          rgba(8, 9, 11, 0.82) 0%,
+          rgba(8, 9, 11, 0.45) 18%,
+          rgba(8, 9, 11, 0.12) 36%,
+          transparent 52%
+        ),
+        /* лёгкий общий veil от пересветов */
+        linear-gradient(
+          to right,
+          rgba(8, 9, 11, 0.22) 0%,
+          transparent 40%,
+          rgba(8, 9, 11, 0.18) 100%
+        );
+    }
+    .hero-copy {
+      position: absolute; left: 0; right: 0; bottom: 0; z-index: 4;
+      padding: clamp(2rem, 5vw, 4rem);
+      padding-bottom: clamp(2.5rem, 7vw, 4.5rem);
+      max-width: 42rem;
+      animation: rise 1s ease both;
+      text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.85),
+        0 8px 28px rgba(0, 0, 0, 0.55);
+    }
+    @media (min-width: 900px) {
+      .hero-copy {
+        max-width: min(36rem, 42vw);
+        padding-left: clamp(2.5rem, 5vw, 4.5rem);
+      }
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .brand {
+      font-family: Syne, sans-serif;
+      font-weight: 800;
+      font-size: clamp(3rem, 9vw, 6rem);
+      line-height: 0.94;
+      letter-spacing: -0.045em;
+      margin-bottom: 0.9rem;
+    }
+    .brand span { color: var(--accent); }
+    .hero h1 {
+      font-family: Syne, sans-serif;
+      font-weight: 700;
+      font-size: clamp(1.15rem, 2.3vw, 1.5rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .hero-lead {
+      color: rgba(244, 240, 232, 0.92);
+      max-width: 28rem;
+      margin-bottom: 1.4rem;
+      font-size: 1rem;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 0.85rem 1.35rem;
+      font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
+      font-weight: 600; border: 1px solid transparent;
+      transition: background 0.25s, border-color 0.25s, color 0.25s;
+      cursor: pointer; font-family: inherit;
+    }
+    .btn-primary { background: var(--accent); color: #16130e; }
+    .btn-primary:hover { background: var(--accent-hot); }
+    .btn-ghost { border-color: rgba(244,240,232,0.28); color: var(--ink); background: transparent; }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+    .projects-index {
+      padding: clamp(3.5rem, 8vw, 6rem) clamp(1.2rem, 4vw, 3rem);
+    }
+    .section-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end;
+      gap: 1rem; margin-bottom: 1.75rem;
+      max-width: 1100px; margin-inline: auto;
+    }
+    .section-head h2 {
+      font-family: Syne, sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      letter-spacing: -0.03em;
+    }
+    .section-head p { color: var(--muted); max-width: 32rem; font-size: 0.95rem; }
+
+    .cases {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; gap: 1rem;
+    }
+    @media (min-width: 720px) {
+      .cases { grid-template-columns: 1fr 1fr; }
+    }
+    .case {
+      border-top: 1px solid var(--line);
+      padding-top: 1rem;
+      display: block;
+      transition: border-color 0.25s;
+    }
+    .case:hover { border-color: var(--accent); }
+    .case .tag {
+      font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 0.35rem;
+    }
+    .case h3 {
+      font-family: Syne, sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+    .case p { color: var(--muted); font-size: 0.92rem; }
+
+    .project {
+      max-width: 1100px;
+      margin: 0 auto;
+      border-top: 1px solid var(--line);
+      padding: clamp(3.5rem, 8vw, 5.5rem) clamp(1.2rem, 4vw, 3rem);
+    }
+    .project-meta {
+      margin-bottom: 1.35rem;
+    }
+    .project-meta .tag {
+      font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 0.45rem;
+    }
+    .project-meta h2 {
+      font-family: Syne, sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      letter-spacing: -0.03em;
+      margin-bottom: 0.45rem;
+    }
+    .project-meta .role {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 0.85rem;
+    }
+    .project-meta .role.todo {
+      font-style: italic;
+      opacity: 0.85;
+    }
+    .project-meta .summary {
+      color: rgba(244, 240, 232, 0.78);
+      max-width: 40rem;
+      font-size: 1rem;
+    }
+    .scope-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 1.1rem;
+      margin-top: 1rem;
+      max-width: 40rem;
+    }
+    .scope-langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .scope-langs span {
+      font-family: Syne, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      padding: 0.35rem 0.55rem;
+      background: var(--surface);
+      min-width: 2.35rem;
+      text-align: center;
+    }
+    .scope-voices {
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .project-block {
+      margin-top: 2rem;
+    }
+    .project-block h3 {
+      font-family: Syne, sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+    .project-block .block-note {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .videos {
+      display: grid; gap: 1rem;
+    }
+    @media (min-width: 800px) {
+      .videos { grid-template-columns: repeat(3, 1fr); }
+    }
+    .v-card {
+      background: var(--surface); border: 1px solid var(--line); padding: 0.65rem;
+    }
+    .v-card video {
+      width: 100%; height: auto; max-height: 70vh;
+      object-fit: contain; background: #000; aspect-ratio: 9 / 16;
+    }
+    .v-card .label {
+      margin-top: 0.65rem;
+      font-family: Syne, sans-serif; font-weight: 700;
+    }
+    .v-card .meta { color: var(--muted); font-size: 0.85rem; margin-top: 0.2rem; }
+
+    .audio-strip { display: grid; gap: 0.5rem; }
+    .track {
+      display: grid; grid-template-columns: auto 1fr auto; gap: 0.85rem; align-items: center;
+      padding: 0.75rem 0.9rem; border: 1px solid var(--line); background: var(--surface);
+      cursor: pointer; transition: border-color 0.25s;
+      width: 100%; text-align: left; color: inherit; font: inherit;
+    }
+    .track:hover, .track[aria-pressed="true"] { border-color: var(--accent); }
+    .track .n { font-family: Syne, sans-serif; color: var(--accent); font-weight: 700; width: 1.4rem; font-size: 0.9rem; }
+    .track .t { font-weight: 600; font-size: 0.95rem; }
+    .track .s { color: var(--muted); font-size: 0.8rem; }
+    .track .play-icon {
+      background: transparent; border: 1px solid var(--line); color: var(--ink);
+      width: 2.2rem; height: 2.2rem; display: grid; place-items: center;
+      pointer-events: none;
+    }
+
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+    @media (min-width: 800px) {
+      .shot-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .shot-grid.wide {
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .shot-grid.wide { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 1000px) {
+      .shot-grid.wide { grid-template-columns: repeat(3, 1fr); }
+    }
+    .work {
+      background: var(--surface);
+      cursor: zoom-in;
+      border: 0;
+      padding: 0;
+      width: 100%;
+      text-align: left;
+      color: inherit;
+      font: inherit;
+      opacity: 0;
+      animation: fadeUp 0.65s ease forwards;
+    }
+    .work img { width: 100%; height: auto; vertical-align: top; }
+    .work:focus-visible { outline-offset: 2px; }
+    @keyframes fadeUp { to { opacity: 1; } }
+
+    .more-wrap {
+      margin-top: 1.25rem;
+    }
+    .more-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 0.75rem 1.2rem;
+      font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase;
+      font-weight: 600;
+      border: 1px solid rgba(244,240,232,0.28);
+      color: var(--ink);
+      background: transparent;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.25s, color 0.25s;
+    }
+    .more-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .archive[hidden] { display: none; }
+    .archive {
+      margin-top: 1.25rem;
+    }
+
+    .about-section {
+      padding: clamp(3.5rem, 8vw, 6rem) clamp(1.2rem, 4vw, 3rem);
+    }
+    .about {
+      max-width: 760px; margin: 0 auto;
+      border-top: 1px solid var(--line);
+      padding-top: 3rem;
+    }
+    .about h2 {
+      font-family: Syne, sans-serif; font-weight: 800;
+      font-size: clamp(1.8rem, 4vw, 2.3rem); letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+    .about p { color: var(--muted); font-size: 1.02rem; margin-bottom: 1rem; }
+    .about .skill-block {
+      margin: 1.5rem 0 0;
+    }
+    .about .skill-block > .label {
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .about .skill-rows {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid var(--line);
+    }
+    .about .skill-row {
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      gap: 1rem;
+      align-items: baseline;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    @media (max-width: 520px) {
+      .about .skill-row {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+        padding: 0.85rem 0;
+      }
+    }
+    .about .skill-row .cat {
+      font-size: 0.8rem;
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .about .skill-row .items {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+    .about .lang-list {
+      display: grid;
+      gap: 0.55rem;
+      margin-top: 0.15rem;
+    }
+    .about .lang-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.5rem 0.85rem;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .about .lang-item:first-child { border-top: 1px solid var(--line); }
+    .about .lang-item .name {
+      font-weight: 600;
+      color: var(--ink);
+      min-width: 6.5rem;
+      font-size: 0.95rem;
+    }
+    .about .lang-item .level {
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .about .open-role {
+      margin: 1.5rem 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .about .links { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
+    .about .links a {
+      color: var(--accent); letter-spacing: 0.06em; text-transform: uppercase;
+      font-size: 0.8rem; font-weight: 600;
+    }
+    .about .links a[href^="mailto:"] {
+      text-transform: none;
+      letter-spacing: 0.01em;
+      font-size: 0.88rem;
+      word-break: break-all;
+    }
+
+    footer {
+      padding: 2rem clamp(1.2rem, 4vw, 3rem) 3rem;
+      color: var(--muted); font-size: 0.8rem;
+      border-top: 1px solid var(--line);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+    }
+    footer a:hover { color: var(--ink); }
+
+    .lb {
+      position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,0.94);
+      display: none; align-items: center; justify-content: center; padding: 1.5rem;
+    }
+    .lb.open { display: flex; }
+    .lb img {
+      max-height: 92vh; max-width: min(96vw, 720px);
+      width: auto; height: auto; object-fit: contain;
+    }
+    .lb-close {
+      position: absolute; top: 1rem; right: 1rem;
+      background: transparent; border: 1px solid var(--line); color: var(--ink);
+      padding: 0.5rem 0.8rem; cursor: pointer; font: inherit;
+    }
+
+    /* Side nav: лёгкий rail в левом gutter; справа зеркальный отступ у main */
+    .site-main {
+      position: relative;
+    }
+    @media (min-width: 960px) {
+      .site-main {
+        padding-left: var(--rail);
+        padding-right: var(--rail);
+      }
+    }
+
+    .side-nav {
+      position: fixed;
+      left: 0; top: 0; bottom: 0;
+      z-index: 40;
+      width: var(--rail);
+      padding: 2rem 0.7rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.05rem;
+      background: transparent;
+      border-right: none;
+      transform: translateX(-8px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    }
+    .side-nav.is-visible {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(0);
+    }
+    .side-nav a {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 0.5rem 0.55rem;
+      border-left: 1px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .side-nav a:hover {
+      color: var(--ink);
+      border-left-color: rgba(244, 240, 232, 0.28);
+    }
+    .side-nav a[aria-current="true"] {
+      color: var(--accent);
+      border-left-color: var(--accent);
+    }
+    .side-nav .side-top {
+      margin-top: 1.25rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      color: rgba(143, 138, 128, 0.85);
+    }
+    @media (max-width: 959px) {
+      .side-nav { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .side-nav { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#projects" data-i18n="skip">К проектам</a>
+
+  <nav class="side-nav" id="side-nav" data-i18n-aria="sideNavAria" aria-label="Навигация по разделам" aria-hidden="true">
+    <a href="#projects" data-i18n="nav.projects">Проекты</a>
+    <a href="#hitfit">HitFit</a>
+    <a href="#gisty">Gisty</a>
+    <a href="#screens" data-i18n="nav.screens">Обои · виджеты</a>
+    <a href="#portraits" data-i18n="nav.portraits">Портреты</a>
+    <a href="#about" data-i18n="nav.about">Обо мне</a>
+    <a class="side-top" href="#top" data-i18n="nav.top">Наверх</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-fill" aria-hidden="true"></div>
+    <div class="hero-person">
+      <img
+        id="hero-photo"
+        src="assets/hero/hero.png"
+        alt="Валерия Романчук"
+        width="1672"
+        height="941"
+        fetchpriority="high"
+        decoding="async"
+      />
+    </div>
+    <div class="hero-blur" aria-hidden="true"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <nav class="nav" data-i18n-aria="mainNavAria" aria-label="Основная навигация">
+      <a href="#hitfit">HitFit</a>
+      <a href="#gisty">Gisty</a>
+      <a href="#screens" data-i18n="nav.screens">Обои · виджеты</a>
+      <a href="#portraits" data-i18n="nav.portraits">Портреты</a>
+      <a href="#about" data-i18n="nav.about">Обо мне</a>
+      <div class="lang" role="group" data-i18n-aria="langAria" aria-label="Язык">
+        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+    <div class="hero-copy">
+      <p class="brand">Valeria<br /><span>Romanchuk</span></p>
+      <h1 data-i18n="hero.h1">Content Manager &amp; AI Creator</h1>
+      <p class="hero-lead" data-i18n="hero.lead">Текст, голос, motion и визуал для мобильных приложений.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#projects" data-i18n="hero.ctaWork">Смотреть проекты</a>
+        <a class="btn btn-ghost" href="#about" data-i18n="hero.ctaContact">Связаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+  <section class="projects-index" id="projects" aria-labelledby="projects-title">
+    <div class="section-head">
+      <h2 id="projects-title" data-i18n="projects.title">Проекты</h2>
+      <p data-i18n="projects.lead">Фитнес, EdTech, кастомизация экранов и AI-визуал — работа в реальных приложениях.</p>
+    </div>
+    <div class="cases">
+      <a class="case" href="#hitfit">
+        <p class="tag">Fitness app</p>
+        <h3>HitFit</h3>
+        <p data-i18n="case.hitfit">Вертикальный motion и войсоверы на шести языках.</p>
+      </a>
+      <a class="case" href="#gisty">
+        <p class="tag">EdTech app</p>
+        <h3>Gisty</h3>
+        <p data-i18n="case.gisty">Голос подкастов и тексты уроков: hook, диалоги, квизы, reflection.</p>
+      </a>
+      <a class="case" href="#screens">
+        <p class="tag">Wallpapers</p>
+        <h3 data-i18n="case.screensTitle">Обои и виджеты</h3>
+        <p data-i18n="case.screens">Календарные обои и виджеты для iPhone и iPad.</p>
+      </a>
+      <a class="case" href="#portraits">
+        <p class="tag">AI visual</p>
+        <h3 data-i18n="case.portraitsTitle">AI-портреты</h3>
+        <p data-i18n="case.portraits">Генерации в разных моделях, стилях и жанрах.</p>
+      </a>
+    </div>
+  </section>
+
+  <article class="project" id="hitfit" aria-labelledby="hitfit-title">
+    <header class="project-meta">
+      <p class="tag" data-i18n="hitfit.tag">Fitness app</p>
+      <h2 id="hitfit-title">HitFit</h2>
+      <p class="role" data-i18n="hitfit.role">Роль: motion, войсоверы</p>
+      <p class="summary" data-i18n="hitfit.summary">Вертикальный motion и workout-войсы на шести языках.</p>
+      <div class="scope-bar" data-i18n-aria="hitfit.scopeAria" aria-label="Языки и голоса">
+        <div class="scope-langs" aria-hidden="true">
+          <span>EN</span>
+          <span>ES</span>
+          <span>FR</span>
+          <span>IT</span>
+          <span>PT</span>
+          <span>ZH</span>
+        </div>
+        <p class="scope-voices">woman · man</p>
+      </div>
+    </header>
+
+    <div class="project-block">
+      <h3 data-i18n="hitfit.motionTitle">Motion</h3>
+      <p class="block-note" data-i18n="hitfit.motionNote">Workout, Break 01, Break 02 — вертикальный формат под сценарий тренировки.</p>
+      <div class="videos">
+        <article class="v-card">
+          <video controls preload="metadata" poster="assets/video/posters/workout.webp" playsinline>
+            <source src="assets/video/workout.mp4" type="video/mp4" />
+          </video>
+          <div class="label">Workout</div>
+          <p class="meta" data-i18n="hitfit.v1">Основной тренировочный ролик</p>
+        </article>
+        <article class="v-card">
+          <video controls preload="metadata" poster="assets/video/posters/break-1.webp" playsinline>
+            <source src="assets/video/break-1.mp4" type="video/mp4" />
+          </video>
+          <div class="label">Break 01</div>
+          <p class="meta" data-i18n="hitfit.v2">Пауза между подходами</p>
+        </article>
+        <article class="v-card">
+          <video controls preload="metadata" poster="assets/video/posters/break-2.webp" playsinline>
+            <source src="assets/video/break-2.mp4" type="video/mp4" />
+          </video>
+          <div class="label">Break 02</div>
+          <p class="meta" data-i18n="hitfit.v3">Восстановление / смена ритма</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="project-block">
+      <h3 data-i18n="hitfit.voiceTitle">Войсоверы</h3>
+      <p class="block-note" data-i18n="hitfit.voiceNote">6 языков × 2 голоса. Ниже — избранное; полный набор по кнопке.</p>
+      <div class="audio-strip" id="hitfit-featured"></div>
+      <div class="more-wrap">
+        <button type="button" class="more-btn" id="hitfit-more-btn" aria-expanded="false" aria-controls="hitfit-more" data-i18n="hitfit.moreClosed">
+          Все языки и голоса
+        </button>
+      </div>
+      <div class="archive audio-strip" id="hitfit-more" hidden></div>
+    </div>
+  </article>
+
+  <article class="project" id="gisty" aria-labelledby="gisty-title">
+    <header class="project-meta">
+      <p class="tag">EdTech app</p>
+      <h2 id="gisty-title">Gisty</h2>
+      <p class="role" data-i18n="gisty.role">Роль: голос подкастов, тексты уроков</p>
+      <p class="summary" data-i18n="gisty.summary">Голос подкастов и тексты уроков для экранов приложения. Зона ответственности: слово и структура прохождения. Иллюстрации на экранах — дизайн-команда.</p>
+    </header>
+
+    <div class="project-block">
+      <h3 data-i18n="gisty.podcastTitle">Подкасты</h3>
+      <div class="audio-strip" id="tracks-gisty"></div>
+    </div>
+
+    <div class="project-block">
+      <h3 data-i18n="gisty.lessonsTitle">Тексты уроков на экране</h3>
+      <p class="block-note" data-i18n="gisty.lessonsNote">Написание и оформление текстового контента для экранов уроков.</p>
+      <div class="shot-grid" id="gisty-lessons-featured"></div>
+    </div>
+  </article>
+
+  <article class="project" id="screens" aria-labelledby="screens-title">
+    <header class="project-meta">
+      <p class="tag">Wallpapers · iPhone &amp; iPad</p>
+      <h2 id="screens-title" data-i18n="screens.title">Обои и виджеты</h2>
+      <p class="role" data-i18n="screens.role">Роль: концепт и визуал обоев и виджетов</p>
+      <p class="summary" data-i18n="screens.summary">Календарные обои и виджеты для iPhone и iPad в приложении кастомизации экранов.</p>
+    </header>
+
+    <div class="project-block">
+      <h3 data-i18n="screens.wallTitle">Календарные обои</h3>
+      <p class="block-note" data-i18n="screens.wallNote">Месячные и годовые календари, несколько стилей.</p>
+      <div class="shot-grid" id="screens-featured"></div>
+    </div>
+
+    <div class="project-block">
+      <h3 data-i18n="screens.widTitle">Виджеты</h3>
+      <p class="block-note" data-i18n="screens.widNote">Виджеты для home screen.</p>
+      <div class="shot-grid wide" id="widgets-featured"></div>
+    </div>
+  </article>
+
+  <article class="project" id="portraits" aria-labelledby="portraits-title">
+    <header class="project-meta">
+      <p class="tag" data-i18n="portraits.tag">AI visual</p>
+      <h2 id="portraits-title" data-i18n="portraits.title">AI-портреты</h2>
+      <p class="role" data-i18n="portraits.role">Личный проект: AI-генерация портретов</p>
+      <p class="summary" data-i18n="portraits.summary">Портфолио генераций: разные модели, возрасты, позы, свет и жанры (fashion, noir, surreal, anime, lifestyle).</p>
+    </header>
+
+    <div class="shot-grid" id="portraits-featured"></div>
+    <div class="more-wrap">
+      <button type="button" class="more-btn" id="portraits-more-btn" aria-expanded="false" aria-controls="portraits-archive" data-i18n="portraits.moreClosed">
+        Весь архив портретов
+      </button>
+    </div>
+    <div class="archive shot-grid" id="portraits-archive" hidden></div>
+  </article>
+
+  <section class="about-section" id="about" aria-labelledby="about-title">
+    <div class="about">
+      <h2 id="about-title" data-i18n="about.title">Обо мне</h2>
+      <p data-i18n="about.p1">Я контент-менеджер и AI-креатор. Делаю текст, голос, motion и визуал для мобильных продуктов — сценарии, войсы, видео и screen kits.</p>
+      <p data-i18n="about.p2">Работала на реальных проектах. Умею отдавать контент в формате, удобном для интеграции (JSON / CMS).</p>
+
+      <div class="skill-block" data-i18n-aria="about.toolsAria" aria-label="Инструменты">
+        <p class="label" data-i18n="about.toolsHeading">Инструменты</p>
+        <div class="skill-rows">
+          <div class="skill-row">
+            <span class="cat" data-i18n="about.gAi">AI и текст</span>
+            <span class="items">ChatGPT · Claude · Gemini · Perplexity</span>
+          </div>
+          <div class="skill-row">
+            <span class="cat" data-i18n="about.gVoice">Озвучка</span>
+            <span class="items">ElevenLabs</span>
+          </div>
+          <div class="skill-row">
+            <span class="cat" data-i18n="about.gVideo">Видео</span>
+            <span class="items">Kling AI · CapCut</span>
+          </div>
+          <div class="skill-row">
+            <span class="cat" data-i18n="about.gDesign">Дизайн</span>
+            <span class="items">Figma · Photoshop · Canva</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-block" data-i18n-aria="about.langsAria" aria-label="Языки">
+        <p class="label" data-i18n="about.langsHeading">Языки</p>
+        <div class="lang-list">
+          <div class="lang-item">
+            <span class="name" data-i18n="about.langRu">Русский</span>
+            <span class="level" data-i18n="about.lvlNative">родной</span>
+          </div>
+          <div class="lang-item">
+            <span class="name">English</span>
+            <span class="level">C1</span>
+          </div>
+          <div class="lang-item">
+            <span class="name">Deutsch</span>
+            <span class="level">B1</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="open-role" data-i18n="about.plus">Рассматриваю роли content / AI creator.</p>
+      <div class="links">
+        <a href="mailto:morgunova.valeria234@gmail.com">morgunova.valeria234@gmail.com</a>
+        <a href="https://t.me/valer0ria" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://linkedin.com/in/valeria-romanchuk-a36174328" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="resume-ru.pdf" download="Valeria-Romanchuk-Resume-RU.pdf" data-i18n="about.resumeRu">Резюме RU</a>
+        <a href="resume-en.pdf" download="Valeria-Romanchuk-Resume-EN.pdf" data-i18n="about.resumeEn">Резюме EN</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="site-footer">
+    <span>© Valeria Romanchuk</span>
+    <a href="#top" data-i18n="nav.top">Наверх</a>
+  </footer>
+  </main>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" data-i18n-aria="lbAria" aria-label="Просмотр изображения" hidden>
+    <button type="button" class="lb-close" id="lb-close" data-i18n="lbClose">Закрыть</button>
+    <img alt="" id="lb-img" />
+  </div>
+
+  <script>
+    const I18N = {
+      ru: {
+        skip: "К проектам",
+        sideNavAria: "Навигация по разделам",
+        mainNavAria: "Основная навигация",
+        langAria: "Язык",
+        "nav.projects": "Проекты",
+        "nav.screens": "Обои · виджеты",
+        "nav.portraits": "Портреты",
+        "nav.about": "Обо мне",
+        "nav.top": "Наверх",
+        "hero.h1": "Content Manager & AI Creator",
+        "hero.lead": "Текст, голос, motion и визуал для мобильных приложений.",
+        "hero.ctaWork": "Смотреть проекты",
+        "hero.ctaContact": "Связаться",
+        "projects.title": "Проекты",
+        "projects.lead": "Фитнес, EdTech, кастомизация экранов и AI-визуал — работа в реальных приложениях.",
+        "case.hitfit": "Вертикальный motion и войсоверы на шести языках.",
+        "case.gisty": "Голос подкастов и тексты уроков: hook, диалоги, квизы, reflection.",
+        "case.screensTitle": "Обои и виджеты",
+        "case.screens": "Календарные обои и виджеты для iPhone и iPad.",
+        "case.portraitsTitle": "AI-портреты",
+        "case.portraits": "Генерации в разных моделях, стилях и жанрах.",
+        "hitfit.tag": "Fitness app",
+        "hitfit.role": "Роль: motion, войсоверы",
+        "hitfit.summary": "Вертикальный motion и workout-войсы на шести языках.",
+        "hitfit.scopeAria": "Языки и голоса",
+        "hitfit.motionTitle": "Motion",
+        "hitfit.motionNote": "Workout, Break 01, Break 02 — вертикальный формат под сценарий тренировки.",
+        "hitfit.v1": "Основной тренировочный ролик",
+        "hitfit.v2": "Пауза между подходами",
+        "hitfit.v3": "Восстановление / смена ритма",
+        "hitfit.voiceTitle": "Войсоверы",
+        "hitfit.voiceNote": "6 языков × 2 голоса. Ниже — избранное; полный набор по кнопке.",
+        "hitfit.moreClosed": "Все языки и голоса",
+        "hitfit.moreOpen": "Скрыть войсоверы",
+        "gisty.role": "Роль: голос подкастов, тексты уроков",
+        "gisty.summary": "Голос подкастов и тексты уроков для экранов приложения. Зона ответственности: слово и структура прохождения. Иллюстрации на экранах — дизайн-команда.",
+        "gisty.podcastTitle": "Подкасты",
+        "gisty.lessonsTitle": "Тексты уроков на экране",
+        "gisty.lessonsNote": "Написание и оформление текстового контента для экранов уроков.",
+        "screens.title": "Обои и виджеты",
+        "screens.role": "Роль: концепт и визуал обоев и виджетов",
+        "screens.summary": "Календарные обои и виджеты для iPhone и iPad в приложении кастомизации экранов.",
+        "screens.wallTitle": "Календарные обои",
+        "screens.wallNote": "Месячные и годовые календари, несколько стилей.",
+        "screens.widTitle": "Виджеты",
+        "screens.widNote": "Виджеты для home screen.",
+        "portraits.tag": "AI visual",
+        "portraits.title": "AI-портреты",
+        "portraits.role": "Личный проект: AI-генерация портретов",
+        "portraits.summary": "Портфолио генераций: разные модели, возрасты, позы, свет и жанры (fashion, noir, surreal, anime, lifestyle).",
+        "portraits.moreClosed": "Весь архив портретов",
+        "portraits.moreOpen": "Скрыть архив",
+        "about.title": "Обо мне",
+        "about.p1": "Я контент-менеджер и AI-креатор. Делаю текст, голос, motion и визуал для мобильных продуктов — сценарии, войсы, видео и screen kits.",
+        "about.p2": "Работала на реальных проектах. Умею отдавать контент в формате, удобном для интеграции (JSON / CMS).",
+        "about.toolsAria": "Инструменты",
+        "about.toolsHeading": "Инструменты",
+        "about.gAi": "AI и текст",
+        "about.gVoice": "Озвучка",
+        "about.gVideo": "Видео",
+        "about.gDesign": "Дизайн",
+        "about.langsAria": "Языки",
+        "about.langsHeading": "Языки",
+        "about.langRu": "Русский",
+        "about.lvlNative": "родной",
+        "about.plus": "Рассматриваю роли content / AI creator.",
+        "about.resumeRu": "Резюме RU",
+        "about.resumeEn": "Резюме EN",
+        lbAria: "Просмотр изображения",
+        lbClose: "Закрыть",
+        heroAlt: "Валерия Романчук",
+        listen: "Слушать",
+        altWallpaper: "Календарные обои",
+        altWidget: "Виджет",
+        altLesson: "Экран урока",
+        altPortrait: "AI-портрет",
+        openLarge: "Открыть крупно",
+        metaTitle: "Valeria Romanchuk — Content Manager & AI Creator",
+        metaDesc: "Content manager и AI-креатор: motion и войсы HitFit, подкасты и тексты уроков Gisty, обои и виджеты, AI-портреты. Языки: RU, EN C1, DE B1.",
+        ogTitle: "Valeria Romanchuk — Content Manager & AI Creator",
+        ogDesc: "Проекты в приложениях: HitFit, Gisty, обои и виджеты, AI-портреты. Текст, голос, видео, визуал.",
+        twDesc: "Motion, войсы, уроки, screen kits, AI-визуал для мобильных продуктов.",
+        ldDesc: "Content manager и AI-креатор: motion, войсы, тексты уроков и визуал для мобильных продуктов."
+      },
+      en: {
+        skip: "Skip to projects",
+        sideNavAria: "Section navigation",
+        mainNavAria: "Primary navigation",
+        langAria: "Language",
+        "nav.projects": "Projects",
+        "nav.screens": "Wallpapers",
+        "nav.portraits": "Portraits",
+        "nav.about": "About",
+        "nav.top": "Top",
+        "hero.h1": "Content Manager & AI Creator",
+        "hero.lead": "Copy, voice, motion, and visuals for mobile apps.",
+        "hero.ctaWork": "See projects",
+        "hero.ctaContact": "Get in touch",
+        "projects.title": "Projects",
+        "projects.lead": "Fitness, EdTech, screen customization, and AI visual — work shipped in real apps.",
+        "case.hitfit": "Vertical motion and voiceovers in six languages.",
+        "case.gisty": "Podcast voice and lesson copy: hooks, dialogues, quizzes, reflection.",
+        "case.screensTitle": "Wallpapers & widgets",
+        "case.screens": "Calendar wallpapers and widgets for iPhone and iPad.",
+        "case.portraitsTitle": "AI portraits",
+        "case.portraits": "Generations across models, styles, and genres.",
+        "hitfit.tag": "Fitness app",
+        "hitfit.role": "Role: motion, voiceovers",
+        "hitfit.summary": "Vertical motion and workout voiceovers in six languages.",
+        "hitfit.scopeAria": "Languages and voices",
+        "hitfit.motionTitle": "Motion",
+        "hitfit.motionNote": "Workout, Break 01, Break 02 — vertical format for the workout script.",
+        "hitfit.v1": "Main workout video",
+        "hitfit.v2": "Break between sets",
+        "hitfit.v3": "Recovery / rhythm change",
+        "hitfit.voiceTitle": "Voiceovers",
+        "hitfit.voiceNote": "6 languages × 2 voices. Featured below; full set on tap.",
+        "hitfit.moreClosed": "All languages & voices",
+        "hitfit.moreOpen": "Hide voiceovers",
+        "gisty.role": "Role: podcast voice, lesson copy",
+        "gisty.summary": "Podcast voice and lesson copy for in-app screens. Scope: writing and lesson structure. On-screen illustrations by the design team.",
+        "gisty.podcastTitle": "Podcasts",
+        "gisty.lessonsTitle": "Lesson copy on screen",
+        "gisty.lessonsNote": "Writing and layout of lesson text content for in-app screens.",
+        "screens.title": "Wallpapers & widgets",
+        "screens.role": "Role: concept and visuals for wallpapers and widgets",
+        "screens.summary": "Calendar wallpapers and widgets for iPhone and iPad in a screen-customization app.",
+        "screens.wallTitle": "Calendar wallpapers",
+        "screens.wallNote": "Monthly and yearly calendars, several styles.",
+        "screens.widTitle": "Widgets",
+        "screens.widNote": "Home-screen widgets.",
+        "portraits.tag": "AI visual",
+        "portraits.title": "AI portraits",
+        "portraits.role": "Personal project: AI portrait generation",
+        "portraits.summary": "Generation portfolio: models, ages, poses, lighting, and genres (fashion, noir, surreal, anime, lifestyle).",
+        "portraits.moreClosed": "Full portrait archive",
+        "portraits.moreOpen": "Hide archive",
+        "about.title": "About",
+        "about.p1": "I'm a content manager and AI creator. I make copy, voice, motion, and visuals for mobile products — scripts, voiceovers, video, and screen kits.",
+        "about.p2": "I worked on real product projects. I deliver content in formats ready for integration (JSON / CMS).",
+        "about.toolsAria": "Tools",
+        "about.toolsHeading": "Tools",
+        "about.gAi": "AI & writing",
+        "about.gVoice": "Voice",
+        "about.gVideo": "Video",
+        "about.gDesign": "Design",
+        "about.langsAria": "Languages",
+        "about.langsHeading": "Languages",
+        "about.langRu": "Russian",
+        "about.lvlNative": "native",
+        "about.plus": "Open to content / AI creator roles.",
+        "about.resumeRu": "Resume RU",
+        "about.resumeEn": "Resume EN",
+        lbAria: "Image preview",
+        lbClose: "Close",
+        heroAlt: "Valeria Romanchuk",
+        listen: "Play",
+        altWallpaper: "Calendar wallpaper",
+        altWidget: "Widget",
+        altLesson: "Lesson screen",
+        altPortrait: "AI portrait",
+        openLarge: "Open larger",
+        metaTitle: "Valeria Romanchuk — Content Manager & AI Creator",
+        metaDesc: "Content manager & AI creator: HitFit motion and voiceovers, Gisty podcasts and lesson copy, wallpapers and widgets, AI portraits. Languages: RU, EN C1, DE B1.",
+        ogTitle: "Valeria Romanchuk — Content Manager & AI Creator",
+        ogDesc: "Projects in apps: HitFit, Gisty, wallpapers & widgets, AI portraits. Copy, voice, video, visuals.",
+        twDesc: "Motion, voiceovers, lessons, screen kits, AI visual for mobile products.",
+        ldDesc: "Content manager & AI creator: motion, voiceovers, lesson copy, and visuals for mobile products."
+      }
+    };
+
+    let lang = "ru";
+    try {
+      const saved = localStorage.getItem("vr-lang");
+      if (saved === "ru" || saved === "en") lang = saved;
+      else if ((navigator.language || "").toLowerCase().startsWith("en")) lang = "en";
+    } catch (_) {}
+
+    function t(key) {
+      return (I18N[lang] && I18N[lang][key]) || I18N.ru[key] || key;
+    }
+
+    function setMeta(selector, attr, value) {
+      const el = document.querySelector(selector);
+      if (el) el.setAttribute(attr, value);
+    }
+
+    function applyStaticI18n() {
+      document.documentElement.lang = lang;
+      document.title = t("metaTitle");
+      setMeta('meta[name="description"]', "content", t("metaDesc"));
+      setMeta('meta[property="og:title"]', "content", t("ogTitle"));
+      setMeta('meta[property="og:description"]', "content", t("ogDesc"));
+      setMeta('meta[property="og:locale"]', "content", lang === "en" ? "en_US" : "ru_RU");
+      setMeta('meta[name="twitter:title"]', "content", t("ogTitle"));
+      setMeta('meta[name="twitter:description"]', "content", t("twDesc"));
+
+      const ld = document.querySelector('script[type="application/ld+json"]');
+      if (ld) {
+        try {
+          const data = JSON.parse(ld.textContent);
+          data.description = t("ldDesc");
+          ld.textContent = JSON.stringify(data, null, 2);
+        } catch (_) {}
+      }
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (key) el.textContent = t(key);
+      });
+      document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-aria");
+        if (key) el.setAttribute("aria-label", t(key));
+      });
+
+      const heroPhoto = document.getElementById("hero-photo");
+      if (heroPhoto) heroPhoto.alt = t("heroAlt");
+
+      document.querySelectorAll(".lang button").forEach((btn) => {
+        btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+      });
+
+      const hitfitBtn = document.getElementById("hitfit-more-btn");
+      if (hitfitBtn) {
+        hitfitBtn.dataset.labelClosed = t("hitfit.moreClosed");
+        hitfitBtn.dataset.labelOpen = t("hitfit.moreOpen");
+        const open = hitfitBtn.getAttribute("aria-expanded") === "true";
+        hitfitBtn.textContent = open ? hitfitBtn.dataset.labelOpen : hitfitBtn.dataset.labelClosed;
+      }
+      const portraitsBtn = document.getElementById("portraits-more-btn");
+      if (portraitsBtn) {
+        portraitsBtn.dataset.labelClosed = t("portraits.moreClosed");
+        portraitsBtn.dataset.labelOpen = t("portraits.moreOpen");
+        const open = portraitsBtn.getAttribute("aria-expanded") === "true";
+        portraitsBtn.textContent = open ? portraitsBtn.dataset.labelOpen : portraitsBtn.dataset.labelClosed;
+      }
+    }
+
+    const portraits = [
+      "4","23","8","30","17","1","28","15","36","2","21","5",
+      "12","31","9","18","3","26","7","37","14","29","10","33",
+      "6","20","38","11","24","16","34","13","22","35","19","32"
+    ];
+
+    const calendarWallpapers = [
+      "preview_ipad-7.webp",
+      "preview_x-2.webp",
+      "preview_6-4.webp",
+      "preview_6.webp",
+      "preview_736.webp",
+      "preview_812-1.webp",
+      "preview_ipad.webp",
+      "preview_ipad-8.webp",
+      "preview_ipad-9.webp"
+    ];
+
+    const widgets = [
+      "widget-april-hud.webp",
+      "widget-june-pcb.webp",
+      "widget-may-daisies.webp",
+      "widget-june-beach.webp",
+      "widget-final-countdown.webp"
+    ];
+
+    const gistyLessonsFeatured = [
+      "lesson-33-screen.webp",
+      "lesson-24-screen.webp",
+      "lesson-20-screen.webp",
+      "lesson-13-screen.webp",
+      "lesson-04-narrative.webp",
+      "lesson-18-screen.webp",
+      "lesson-07-knowledge-check.webp",
+      "lesson-30-screen.webp"
+    ];
+
+    const featuredPortraitIds = [
+      "8","36","17","28","3","14","38","35","33","26","20","23"
+    ];
+
+    let delay = 0;
+
+    function makeWork(name, folder, altPrefix, idx) {
+      const file = name.endsWith(".webp") ? name : `${name}.webp`;
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "work";
+      el.style.animationDelay = `${(delay++ % 14) * 0.035}s`;
+      el.setAttribute("aria-label", `${altPrefix} ${idx + 1}. ${t("openLarge")}`);
+      el.innerHTML = `<img src="assets/${folder}/thumbs/${file}" alt="${altPrefix} ${idx + 1}" loading="lazy" decoding="async" data-full="assets/${folder}/full/${file}" width="720" height="960" />`;
+      return el;
+    }
+
+    function fillGrid(container, list, folder, altPrefix, startIdx) {
+      list.forEach((name, i) => {
+        container.appendChild(makeWork(name, folder, altPrefix, (startIdx || 0) + i));
+      });
+    }
+
+    const screensFeaturedEl = document.getElementById("screens-featured");
+    const widgetsFeaturedEl = document.getElementById("widgets-featured");
+    const gistyLessonsFeaturedEl = document.getElementById("gisty-lessons-featured");
+    const portraitsFeaturedEl = document.getElementById("portraits-featured");
+    const portraitsArchiveEl = document.getElementById("portraits-archive");
+    const portraitsArchiveList = portraits.filter((id) => !featuredPortraitIds.includes(id));
+    let portraitsArchiveLoaded = false;
+    let portraitsArchiveWasOpen = false;
+
+    function rebuildGrids() {
+      delay = 0;
+      portraitsArchiveWasOpen = portraitsArchiveEl && !portraitsArchiveEl.hidden;
+      screensFeaturedEl.innerHTML = "";
+      widgetsFeaturedEl.innerHTML = "";
+      gistyLessonsFeaturedEl.innerHTML = "";
+      portraitsFeaturedEl.innerHTML = "";
+      portraitsArchiveEl.innerHTML = "";
+      portraitsArchiveLoaded = false;
+
+      fillGrid(screensFeaturedEl, calendarWallpapers, "screens", t("altWallpaper"), 0);
+      fillGrid(widgetsFeaturedEl, widgets, "widgets", t("altWidget"), 0);
+      fillGrid(gistyLessonsFeaturedEl, gistyLessonsFeatured, "gisty/lessons", t("altLesson"), 0);
+      fillGrid(portraitsFeaturedEl, featuredPortraitIds, "gallery", t("altPortrait"), 0);
+
+      if (portraitsArchiveWasOpen) {
+        fillGrid(portraitsArchiveEl, portraitsArchiveList, "gallery", t("altPortrait"), featuredPortraitIds.length);
+        portraitsArchiveLoaded = true;
+        portraitsArchiveEl.hidden = false;
+        const btn = document.getElementById("portraits-more-btn");
+        if (btn) {
+          btn.setAttribute("aria-expanded", "true");
+          btn.textContent = t("portraits.moreOpen");
+        }
+      }
+    }
+
+    function toggleArchive(btn, archiveEl, loadFn) {
+      const open = btn.getAttribute("aria-expanded") === "true";
+      if (open) {
+        archiveEl.hidden = true;
+        btn.setAttribute("aria-expanded", "false");
+        btn.textContent = btn.dataset.labelClosed;
+      } else {
+        loadFn();
+        archiveEl.hidden = false;
+        btn.setAttribute("aria-expanded", "true");
+        btn.textContent = btn.dataset.labelOpen;
+      }
+    }
+
+    const portraitsMoreBtn = document.getElementById("portraits-more-btn");
+    portraitsMoreBtn.addEventListener("click", () => {
+      toggleArchive(portraitsMoreBtn, portraitsArchiveEl, () => {
+        if (!portraitsArchiveLoaded) {
+          fillGrid(portraitsArchiveEl, portraitsArchiveList, "gallery", t("altPortrait"), featuredPortraitIds.length);
+          portraitsArchiveLoaded = true;
+        }
+      });
+    });
+
+    const lb = document.getElementById("lb");
+    const lbImg = document.getElementById("lb-img");
+    const lbClose = document.getElementById("lb-close");
+    let lastFocus = null;
+
+    function openLb(src, alt) {
+      lastFocus = document.activeElement;
+      lbImg.src = src;
+      lbImg.alt = alt || "";
+      lb.hidden = false;
+      lb.classList.add("open");
+      lbClose.focus();
+    }
+    function closeLb() {
+      lb.classList.remove("open");
+      lb.hidden = true;
+      lbImg.removeAttribute("src");
+      if (lastFocus) lastFocus.focus();
+    }
+
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".work");
+      if (!btn) return;
+      const img = btn.querySelector("img");
+      if (!img) return;
+      openLb(img.dataset.full, img.alt);
+    });
+    lbClose.addEventListener("click", closeLb);
+    lb.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lb.classList.contains("open")) closeLb();
+    });
+
+    const projects = {
+      hitfit: [
+        ["EN · woman", "assets/audio/hitfit/en-woman.mp3"],
+        ["EN · man", "assets/audio/hitfit/en-man.mp3"],
+        ["ES · woman", "assets/audio/hitfit/es-woman.mp3"],
+        ["ES · man", "assets/audio/hitfit/es-man.mp3"],
+        ["FR · woman", "assets/audio/hitfit/fr-woman.mp3"],
+        ["FR · man", "assets/audio/hitfit/fr-man.mp3"],
+        ["IT · woman", "assets/audio/hitfit/it-woman.mp3"],
+        ["IT · man", "assets/audio/hitfit/it-man.mp3"],
+        ["PT · woman", "assets/audio/hitfit/pt-woman.mp3"],
+        ["PT · man", "assets/audio/hitfit/pt-man.mp3"],
+        ["ZH · woman", "assets/audio/hitfit/zh-woman.mp3"],
+        ["ZH · man", "assets/audio/hitfit/zh-man.mp3"],
+      ],
+      gisty: [
+        ["01 · EN", "assets/audio/gisty/episode-1.mp3"],
+        ["02 · EN", "assets/audio/gisty/episode-2.mp3"],
+        ["03 · EN", "assets/audio/gisty/episode-3.mp3"],
+        ["04 · EN", "assets/audio/gisty/episode-4.mp3"],
+        ["05 · EN", "assets/audio/gisty/episode-5.mp3"],
+      ]
+    };
+
+    const audio = new Audio();
+    let currentBtn = null;
+
+    function resetTracks() {
+      document.querySelectorAll(".track").forEach((x) => x.setAttribute("aria-pressed", "false"));
+      document.querySelectorAll(".track .play-icon").forEach((b) => (b.textContent = "▶"));
+    }
+
+    function fillColumn(elId, label, tracks, numberOffset) {
+      const el = document.getElementById(elId);
+      el.innerHTML = "";
+      const offset = numberOffset || 0;
+      tracks.forEach(([title, src], i) => {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = "track";
+        row.setAttribute("aria-pressed", "false");
+        row.setAttribute("aria-label", `${t("listen")}: ${title}, ${label}`);
+        row.innerHTML = `<span class="n" aria-hidden="true">${String(offset + i + 1).padStart(2, "0")}</span><div><div class="t">${title}</div><div class="s">${label}</div></div><span class="play-icon" aria-hidden="true">▶</span>`;
+        const icon = row.querySelector(".play-icon");
+        row.addEventListener("click", async () => {
+          if (currentBtn === row && !audio.paused) {
+            audio.pause();
+            icon.textContent = "▶";
+            row.setAttribute("aria-pressed", "false");
+            return;
+          }
+          resetTracks();
+          audio.src = src;
+          try {
+            await audio.play();
+            icon.textContent = "❚❚";
+            row.setAttribute("aria-pressed", "true");
+            currentBtn = row;
+          } catch (err) {
+            icon.textContent = "▶";
+            row.setAttribute("aria-pressed", "false");
+          }
+        });
+        el.appendChild(row);
+      });
+    }
+
+    const hitfitFeatured = projects.hitfit.slice(0, 4);
+    const hitfitRest = projects.hitfit.slice(4);
+    let hitfitMoreWasOpen = false;
+
+    function rebuildAudio() {
+      const moreEl = document.getElementById("hitfit-more");
+      const moreBtn = document.getElementById("hitfit-more-btn");
+      hitfitMoreWasOpen = moreEl && !moreEl.hidden;
+      fillColumn("hitfit-featured", "HitFit", hitfitFeatured, 0);
+      fillColumn("hitfit-more", "HitFit", hitfitRest, 4);
+      fillColumn("tracks-gisty", "Gisty", projects.gisty, 0);
+      if (hitfitMoreWasOpen) {
+        moreEl.hidden = false;
+        moreBtn.setAttribute("aria-expanded", "true");
+        moreBtn.textContent = t("hitfit.moreOpen");
+      } else {
+        moreEl.hidden = true;
+        moreBtn.setAttribute("aria-expanded", "false");
+        moreBtn.textContent = t("hitfit.moreClosed");
+      }
+    }
+
+    const hitfitMoreBtn = document.getElementById("hitfit-more-btn");
+    const hitfitMoreEl = document.getElementById("hitfit-more");
+    hitfitMoreBtn.addEventListener("click", () => {
+      const open = hitfitMoreBtn.getAttribute("aria-expanded") === "true";
+      if (open) {
+        hitfitMoreEl.hidden = true;
+        hitfitMoreBtn.setAttribute("aria-expanded", "false");
+        hitfitMoreBtn.textContent = hitfitMoreBtn.dataset.labelClosed;
+      } else {
+        hitfitMoreEl.hidden = false;
+        hitfitMoreBtn.setAttribute("aria-expanded", "true");
+        hitfitMoreBtn.textContent = hitfitMoreBtn.dataset.labelOpen;
+      }
+    });
+
+    audio.addEventListener("ended", resetTracks);
+
+    function setLang(next) {
+      if (next !== "ru" && next !== "en") return;
+      lang = next;
+      try { localStorage.setItem("vr-lang", lang); } catch (_) {}
+      applyStaticI18n();
+      rebuildGrids();
+      rebuildAudio();
+    }
+
+    document.querySelectorAll(".lang button").forEach((btn) => {
+      btn.addEventListener("click", () => setLang(btn.dataset.lang));
+    });
+
+    applyStaticI18n();
+    rebuildGrids();
+    rebuildAudio();
+
+    const sideNav = document.getElementById("side-nav");
+    const heroEl = document.getElementById("top");
+    const footerEl = document.getElementById("site-footer");
+    const sideLinks = Array.from(sideNav.querySelectorAll('a[href^="#"]')).filter(
+      (a) => !a.classList.contains("side-top")
+    );
+    const sectionIds = ["projects", "hitfit", "gisty", "screens", "portraits", "about"];
+
+    let pastHero = false;
+    let nearFooter = false;
+
+    function syncSideNav() {
+      const show = pastHero && !nearFooter;
+      sideNav.classList.toggle("is-visible", show);
+      sideNav.setAttribute("aria-hidden", show ? "false" : "true");
+    }
+
+    const heroWatcher = new IntersectionObserver(
+      ([entry]) => {
+        pastHero = !entry.isIntersecting;
+        syncSideNav();
+      },
+      { threshold: 0, rootMargin: "0px" }
+    );
+    heroWatcher.observe(heroEl);
+
+    const footerWatcher = new IntersectionObserver(
+      ([entry]) => {
+        nearFooter = entry.isIntersecting;
+        syncSideNav();
+      },
+      { threshold: 0, rootMargin: "80px 0px 0px 0px" }
+    );
+    footerWatcher.observe(footerEl);
+
+    const sectionWatcher = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (!visible.length) return;
+        const id = visible[0].target.id;
+        sideLinks.forEach((a) => {
+          const on = a.getAttribute("href") === `#${id}`;
+          if (on) a.setAttribute("aria-current", "true");
+          else a.removeAttribute("aria-current");
+        });
+      },
+      { rootMargin: "-28% 0px -55% 0px", threshold: [0, 0.1, 0.25, 0.5] }
+    );
+    sectionIds.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) sectionWatcher.observe(el);
+    });
+  </script>
+</body>
+</html>

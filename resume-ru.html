@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Валерия Романчук — Резюме</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: #fff;
+      color: #1a1c20;
+      font-family: Manrope, system-ui, sans-serif;
+      font-size: 9pt;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 210mm;
+      padding: 10mm 13mm 9mm;
+      margin: 0 auto;
+    }
+    header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      align-items: end;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #1a1c20;
+      margin-bottom: 14px;
+    }
+    .name {
+      font-family: Syne, sans-serif;
+      font-weight: 800;
+      font-size: 22pt;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .role {
+      margin-top: 4px;`n      font-size: 10pt;
+      font-weight: 600;
+      color: #8a6a2f;
+    }
+    .contacts {
+      text-align: right;
+      font-size: 8.5pt;
+      color: #3d4148;
+      line-height: 1.55;
+    }
+    .contacts a { color: inherit; text-decoration: none; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin: 8px 0 10px;
+      font-size: 8.4pt;
+      color: #555960;
+    }
+    .meta span::before {
+      content: "";
+      display: inline-block;
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: #c9a45a;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    h2 {
+      font-family: Syne, sans-serif;
+      font-size: 10pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1a1c20;
+      border-bottom: 1px solid #d8d4cb;
+      padding-bottom: 4px;
+      margin: 10px 0 6px;
+    }
+    .job { margin-bottom: 8px; }
+    .job-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+    .job-title { font-weight: 700; font-size: 10.2pt; }
+    .job-dates { font-size: 8.4pt; color: #666; white-space: nowrap; }
+    .job-org {
+      font-size: 9pt;
+      color: #8a6a2f;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .job-sub {
+      font-size: 8.3pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #555960;
+      margin: 7px 0 3px;
+    }
+    ul { padding-left: 1.1em; margin: 0; }
+    li { margin: 2px 0; }
+    li::marker { color: #c9a45a; }
+    .two {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+    .pill {
+      border: 1px solid #d8d4cb;
+      padding: 2px 8px;
+      font-size: 8pt;
+      border-radius: 2px;
+      background: #f7f5f0;
+    }
+    .lang-row {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 6px;
+      padding: 3px 0;
+      border-bottom: 1px solid #eeeae2;
+      font-size: 9pt;
+    }
+    .lang-row strong { font-weight: 700; }
+    .lang-row span { color: #555960; }
+    .edu-line { margin-bottom: 2px; }
+    .muted { color: #555960; font-size: 8.5pt; }
+    .about p { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <p class="name">Валерия Романчук</p>
+        <p class="role">Content Manager &amp; AI Creator</p>
+      </div>
+      <div class="contacts">
+        <div><a href="mailto:morgunova.valeria234@gmail.com">morgunova.valeria234@gmail.com</a></div>
+        <div><a href="https://t.me/valer0ria">t.me/valer0ria</a></div>
+        <div><a href="https://linkedin.com/in/valeria-romanchuk-a36174328">linkedin.com/in/valeria-romanchuk-a36174328</a></div>
+        <div>Минск, Беларусь</div>
+      </div>
+    </header>
+
+    <div class="meta">
+      <span>Разрешение на работу: Беларусь</span>
+      <span>Удалённо / гибрид / офис</span>
+      <span>Полная или частичная занятость</span>
+      <span>Редкие командировки — да</span>
+    </div>
+
+    <h2>Профиль</h2>
+    <p>
+      Контент-менеджер с опытом 4+ лет. Делаю текст, голос, motion и визуал для мобильных продуктов:
+      тексты уроков, войсы, видео, screen kits. Работаю с AI-пайплайнами и отдаю контент в JSON/CMS для интеграции.
+    </p>
+
+    <h2>Опыт</h2>
+
+    <article class="job">
+      <div class="job-head">
+        <p class="job-title">Контент-менеджер</p>
+        <p class="job-dates">Авг 2025 — н.в. · 1 г. 1 мес.</p>
+      </div>
+      <p class="job-org">ООО «Прайм Технолоджис» (aiby.com) · Минск</p>
+      <p class="muted">СМИ / маркетинг / производство мультимедиа · Контент и продукт</p>
+
+      <p class="job-sub">Контент и продукт</p>
+      <ul>
+        <li>Разрабатывала англоязычный образовательный контент для мобильного приложения: сценарии, тексты курсов, тесты, игры; анализировала источники и тренды.</li>
+        <li>Оформляла контент в Figma; генерировала аудио на 5+ языках и подкасты (EdTech); делала видео для фитнес-приложения с AI.</li>
+        <li>Тестировала AI-инструменты; подбирала референсы и контролировала качество; конкурентный анализ; Amplitude.</li>
+      </ul>
+
+      <p class="job-sub">Техническая реализация</p>
+      <ul>
+        <li>Структурировала уроки/тесты/игры в JSON для интеграции; ключи для GitHub; проверяла отображение после релиза.</li>
+        <li>Загружала статичные и живые обои, виджеты в CMS.</li>
+      </ul>
+
+      <p class="job-sub">Результаты</p>
+      <ul>
+        <li>Контент неоднократно входил в самые скачиваемые материалы; участие в 3 продуктовых проектах.</li>
+        <li>Улучшила пайплайн AI-аудио; освоила JSON за день и встроила в процесс.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <p class="job-title">Специалист-аналитик</p>
+        <p class="job-dates">Авг 2022 — Июл 2025 · 3 г.</p>
+      </div>
+      <p class="job-org">ВебиКо · ИТ / системная интеграция / бизнес-консалтинг</p>
+      <ul>
+        <li>Создавала и оптимизировала Amazon-листинги (свой бренд + клиенты): Title, bullets, description, keywords, категории, медиа.</li>
+        <li>Вела матрицы и Variation Sheets; шаблоны массовой заливки (200+ SKU) для Vendor/Seller Central.</li>
+        <li>Переписка с Amazon Support; восстановление заблокированных листингов; Account Health.</li>
+      </ul>
+      <p class="job-sub">Результаты</p>
+      <ul>
+        <li>Внутреннее руководство по листингам на 60+ стр. (RU + EN); обучение новых сотрудников.</li>
+        <li>Находила и устраняла десятки ошибок в шаблонах до публикации.</li>
+      </ul>
+    </article>
+
+    <div class="two">
+      <div>
+        <h2>Образование</h2>
+        <p class="edu-line"><strong>Минский государственный лингвистический университет</strong> · Минск</p>
+        <p class="muted">2022 · Факультет английского языка — Преподавание (высшее)</p>
+
+        <h2>Языки</h2>
+        <div class="lang-row"><strong>Русский</strong><span>Родной</span></div>
+        <div class="lang-row"><strong>English</strong><span>C1 — Advanced</span></div>
+        <div class="lang-row"><strong>Deutsch</strong><span>B1 — Intermediate</span></div>
+      </div>
+      <div>
+        <h2>Инструменты</h2>
+        <p class="muted" style="margin-bottom:4px">AI и текст</p>
+        <div class="pill-row">
+          <span class="pill">ChatGPT</span><span class="pill">Claude</span><span class="pill">Gemini</span><span class="pill">Perplexity</span>
+        </div>
+        <p class="muted" style="margin:8px 0 4px">Голос и видео</p>
+        <div class="pill-row">
+          <span class="pill">ElevenLabs</span><span class="pill">Kling AI</span><span class="pill">CapCut</span>
+        </div>
+        <p class="muted" style="margin:8px 0 4px">Дизайн и сдача</p>
+        <div class="pill-row">
+          <span class="pill">Figma</span><span class="pill">Photoshop</span><span class="pill">Canva</span><span class="pill">JSON</span><span class="pill">CMS</span><span class="pill">GitHub</span>
+        </div>
+      </div>
+    </div>
+
+    <h2>Обо мне</h2>
+    <div class="about">
+      <p>
+        Быстро осваиваю новые инструменты в продакшене (также NetSuite ERP, Keepa, Shutterstock, Excel/Word, Google Docs).
+        Структурирую работу и соблюдаю дедлайны без потери качества; открыта к обратной связи, беру ответственность, довожу до конца.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

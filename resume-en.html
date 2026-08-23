@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Valeria Romanchuk — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: #fff;
+      color: #1a1c20;
+      font-family: Manrope, system-ui, sans-serif;
+      font-size: 9pt;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 210mm;
+      padding: 10mm 13mm 9mm;
+      margin: 0 auto;
+    }
+    header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      align-items: end;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #1a1c20;
+      margin-bottom: 14px;
+    }
+    .name {
+      font-family: Syne, sans-serif;
+      font-weight: 800;
+      font-size: 22pt;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .role {
+      margin-top: 4px;
+      font-size: 10pt;
+      font-weight: 600;
+      color: #8a6a2f;
+    }
+    .contacts {
+      text-align: right;
+      font-size: 8.5pt;
+      color: #3d4148;
+      line-height: 1.55;
+    }
+    .contacts a { color: inherit; text-decoration: none; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin: 8px 0 10px;
+      font-size: 8.4pt;
+      color: #555960;
+    }
+    .meta span::before {
+      content: "";
+      display: inline-block;
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: #c9a45a;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    h2 {
+      font-family: Syne, sans-serif;
+      font-size: 10pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1a1c20;
+      border-bottom: 1px solid #d8d4cb;
+      padding-bottom: 4px;
+      margin: 10px 0 6px;
+    }
+    .job { margin-bottom: 8px; }
+    .job-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+    .job-title {
+      font-weight: 700;
+      font-size: 10.2pt;
+    }
+    .job-dates {
+      font-size: 8.4pt;
+      color: #666;
+      white-space: nowrap;
+    }
+    .job-org {
+      font-size: 9pt;
+      color: #8a6a2f;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .job-sub {
+      font-size: 8.3pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #555960;
+      margin: 7px 0 3px;
+    }
+    ul {
+      padding-left: 1.1em;
+      margin: 0;
+    }
+    li { margin: 2px 0; }
+    li::marker { color: #c9a45a; }
+    .two {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 4px;
+    }
+    .pill {
+      border: 1px solid #d8d4cb;
+      padding: 2px 8px;
+      font-size: 8pt;
+      border-radius: 2px;
+      background: #f7f5f0;
+    }
+    .lang-row {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 6px;
+      padding: 3px 0;
+      border-bottom: 1px solid #eeeae2;
+      font-size: 9pt;
+    }
+    .lang-row strong { font-weight: 700; }
+    .lang-row span { color: #555960; }
+    .edu-line { margin-bottom: 2px; }
+    .edu-line strong { font-weight: 700; }
+    .muted { color: #555960; font-size: 8.5pt; }
+    .about p { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <p class="name">Valeria Romanchuk</p>
+        <p class="role">Content Manager &amp; AI Creator</p>
+      </div>
+      <div class="contacts">
+        <div><a href="mailto:morgunova.valeria234@gmail.com">morgunova.valeria234@gmail.com</a></div>
+        <div><a href="https://t.me/valer0ria">t.me/valer0ria</a></div>
+        <div><a href="https://linkedin.com/in/valeria-romanchuk-a36174328">linkedin.com/in/valeria-romanchuk-a36174328</a></div>
+        <div>Minsk, Belarus</div>
+      </div>
+    </header>
+
+    <div class="meta">
+      <span>Work auth: Belarus</span>
+      <span>Remote / hybrid / on-site</span>
+      <span>Full-time or part-time</span>
+      <span>Occasional travel OK</span>
+    </div>
+
+    <h2>Profile</h2>
+    <p>
+      Content manager with 4+ years of experience. Build and ship text, voice, motion, and visual content for mobile products:
+      lesson copy, voiceovers, video, screen kits. Comfortable with AI production pipelines and JSON/CMS handoff for engineering.
+    </p>
+
+    <h2>Experience</h2>
+
+    <article class="job">
+      <div class="job-head">
+        <p class="job-title">Content Manager</p>
+        <p class="job-dates">Aug 2025 — Present · 1 yr 1 mo</p>
+      </div>
+      <p class="job-org">Prime Technologies LLC (aiby.com) · Minsk</p>
+      <p class="muted">Media / marketing / multimedia production · Content &amp; product</p>
+
+      <p class="job-sub">Content &amp; product</p>
+      <ul>
+        <li>Developed English educational content for a mobile app: teaser scripts, course texts, quizzes, interactive games; researched sources and trends.</li>
+        <li>Laid out content in Figma; generated audio in 5+ languages and podcasts (EdTech); produced fitness-app video with AI tools.</li>
+        <li>Evaluated AI tools; selected design references and QA’d final assets; competitor analysis; Amplitude metrics.</li>
+      </ul>
+
+      <p class="job-sub">Technical delivery</p>
+      <ul>
+        <li>Structured lessons/quizzes/games as JSON for mobile integration; GitHub keys; verified display after release.</li>
+        <li>Uploaded static/live wallpapers and widgets to CMS.</li>
+      </ul>
+
+      <p class="job-sub">Selected results</p>
+      <ul>
+        <li>Content repeatedly ranked among the app’s most downloaded materials; contributed to 3 product projects.</li>
+        <li>Improved AI audio pipeline quality/speed; adopted JSON into daily workflow within a day.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <p class="job-title">Analyst Specialist</p>
+        <p class="job-dates">Aug 2022 — Jul 2025 · 3 yrs</p>
+      </div>
+      <p class="job-org">WebiCo · IT / systems integration / business consulting</p>
+      <ul>
+        <li>Built and optimized Amazon listings (own brand + clients): titles, bullets, descriptions, keywords, categories, media.</li>
+        <li>Managed variation matrices and Variation Sheets; mass-upload templates (200+ SKUs) for Vendor/Seller Central.</li>
+        <li>Amazon Support correspondence; restored blocked listings; Account Health management.</li>
+      </ul>
+      <p class="job-sub">Selected results</p>
+      <ul>
+        <li>Wrote a 60+ page Amazon listings playbook (RU + EN); trained new hires on listing workflows.</li>
+        <li>Caught and fixed dozens of template errors before publication.</li>
+      </ul>
+    </article>
+
+    <div class="two">
+      <div>
+        <h2>Education</h2>
+        <p class="edu-line"><strong>Minsk State Linguistic University</strong> · Minsk</p>
+        <p class="muted">2022 · Faculty of English Language — Teaching (Higher education)</p>
+
+        <h2>Languages</h2>
+        <div class="lang-row"><strong>Russian</strong><span>Native</span></div>
+        <div class="lang-row"><strong>English</strong><span>C1 — Advanced</span></div>
+        <div class="lang-row"><strong>German</strong><span>B1 — Intermediate</span></div>
+      </div>
+      <div>
+        <h2>Tools</h2>
+        <p class="muted" style="margin-bottom:4px">AI &amp; writing</p>
+        <div class="pill-row">
+          <span class="pill">ChatGPT</span><span class="pill">Claude</span><span class="pill">Gemini</span><span class="pill">Perplexity</span>
+        </div>
+        <p class="muted" style="margin:8px 0 4px">Voice &amp; video</p>
+        <div class="pill-row">
+          <span class="pill">ElevenLabs</span><span class="pill">Kling AI</span><span class="pill">CapCut</span>
+        </div>
+        <p class="muted" style="margin:8px 0 4px">Design &amp; delivery</p>
+        <div class="pill-row">
+          <span class="pill">Figma</span><span class="pill">Photoshop</span><span class="pill">Canva</span><span class="pill">JSON</span><span class="pill">CMS</span><span class="pill">GitHub</span>
+        </div>
+      </div>
+    </div>
+
+    <h2>About</h2>
+    <div class="about">
+      <p>
+        Fast ramp-up on new tools in production (also NetSuite ERP, Keepa, Shutterstock, Excel/Word, Google Docs).
+        Structure work, hit deadlines without dropping quality; open to feedback, take ownership, finish what I start.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
