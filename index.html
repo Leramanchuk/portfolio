@@ -255,7 +255,7 @@
     }
     @media (min-width: 900px) {
       .hero-copy {
-        max-width: min(36rem, 42vw);
+        max-width: min(44rem, 52vw);
         padding-left: clamp(2.5rem, 5vw, 4.5rem);
       }
     }
@@ -275,26 +275,29 @@
     .brand-fit {
       display: block;
       width: 100%;
-      overflow: hidden;
+      overflow: visible;
       margin-bottom: 0.9rem;
     }
     .brand {
       font-family: Syne, sans-serif;
       font-weight: 800;
-      font-size: clamp(2.4rem, 8.5vw, 6rem);
+      font-size: clamp(2.2rem, 5.2vw + 0.4rem, 5.25rem);
       line-height: 0.92;
       letter-spacing: -0.05em;
       margin: 0;
       width: max-content;
       max-width: none;
       transform-origin: left top;
-      will-change: transform;
     }
     .brand-line {
       display: block;
       white-space: nowrap;
     }
     .brand-line--accent { color: var(--accent); }
+    @media (max-width: 719px) {
+      .brand-fit { overflow: hidden; }
+      .brand { font-size: clamp(2.4rem, 12vw, 3.5rem); }
+    }
     .hero h1 {
       font-family: Syne, sans-serif;
       font-weight: 700;
@@ -737,7 +740,7 @@
       .side-nav { transition: none; }
     }
 
-    /* Mobile: быстрые ссылки + кнопка наверх */
+    /* Mobile: меню-панель + наверх (без горизонтального скролла) */
     .mobile-dock {
       position: fixed;
       left: 0.75rem;
@@ -745,13 +748,12 @@
       bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
       z-index: 45;
       display: none;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.4rem 0.4rem 0.4rem 0.55rem;
-      background: rgba(12, 13, 16, 0.88);
-      border: 1px solid var(--line);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.5rem;
+      padding: 0;
+      background: transparent;
+      border: 0;
       opacity: 0;
       visibility: hidden;
       transform: translateY(12px);
@@ -764,50 +766,98 @@
       transform: translateY(0);
       pointer-events: auto;
     }
-    .mobile-dock-links {
+    .mobile-dock-panel {
       display: flex;
-      align-items: center;
-      gap: 0.15rem;
-      overflow-x: auto;
+      flex-direction: column;
+      padding: 0.35rem;
+      background: rgba(12, 13, 16, 0.94);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      max-height: min(70vh, 28rem);
+      overflow-y: auto;
       -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-      flex: 1;
-      min-width: 0;
     }
-    .mobile-dock-links::-webkit-scrollbar { display: none; }
-    .mobile-dock-links a {
-      flex: 0 0 auto;
-      padding: 0.55rem 0.65rem;
-      font-size: 0.68rem;
+    .mobile-dock-panel[hidden] { display: none !important; }
+    .mobile-dock-panel a {
+      display: block;
+      padding: 0.85rem 0.95rem;
+      font-size: 0.78rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--muted);
-      white-space: nowrap;
+      border-bottom: 1px solid var(--line);
     }
-    .mobile-dock-links a[aria-current="true"] { color: var(--accent); }
-    .mobile-dock-links a:hover { color: var(--ink); }
-    .to-top {
-      flex: 0 0 auto;
-      width: 2.55rem;
-      height: 2.55rem;
+    .mobile-dock-panel a:last-child { border-bottom: 0; }
+    .mobile-dock-panel a[aria-current="true"] { color: var(--accent); }
+    .mobile-dock-panel a:hover { color: var(--ink); }
+    .mobile-dock-bar {
+      display: flex;
+      align-items: center;
+      padding: 0;
+      background: rgba(12, 13, 16, 0.92);
       border: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .mobile-menu-btn {
+      flex: 1;
+      min-width: 0;
+      min-height: 2.55rem;
+      border: 0;
       background: transparent;
       color: var(--ink);
       font: inherit;
-      font-size: 1rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      text-align: left;
+      padding: 0 0.9rem;
+      cursor: pointer;
+    }
+    .mobile-menu-btn[aria-expanded="true"] { color: var(--accent); }
+    .to-top {
+      position: fixed;
+      right: 0.75rem;
+      bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+      z-index: 46;
+      width: 2.75rem;
+      height: 2.75rem;
+      border: 1px solid var(--line);
+      background: rgba(12, 13, 16, 0.92);
+      color: var(--ink);
+      font: inherit;
+      font-size: 1.05rem;
       line-height: 1;
       cursor: pointer;
-      display: inline-flex;
+      display: none;
       align-items: center;
       justify-content: center;
-      transition: border-color 0.2s, color 0.2s, background 0.2s;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.28s ease, visibility 0.28s, border-color 0.2s, color 0.2s;
+    }
+    .to-top.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
     }
     .to-top:hover {
       border-color: var(--accent);
       color: var(--accent);
     }
     @media (max-width: 959px) {
-      .mobile-dock { display: flex; }
+      .mobile-dock {
+        display: flex;
+        right: 4.1rem;
+      }
+      .to-top { display: inline-flex; }
       #projects, #hitfit, #gisty, #screens, #portraits, #about, #contact {
         scroll-margin-top: 1rem;
         scroll-margin-bottom: 5.5rem;
@@ -817,7 +867,7 @@
       }
     }
     @media (prefers-reduced-motion: reduce) {
-      .mobile-dock { transition: none; }
+      .mobile-dock, .to-top { transition: none; }
     }
   </style>
 </head>
@@ -835,7 +885,7 @@
   </nav>
 
   <nav class="mobile-dock" id="mobile-dock" data-i18n-aria="quickNavAria" aria-label="Быстрые ссылки" aria-hidden="true">
-    <div class="mobile-dock-links">
+    <div class="mobile-dock-panel" id="mobile-dock-panel" hidden>
       <a href="#projects" data-i18n="nav.projects">Проекты</a>
       <a href="#hitfit">HitFit</a>
       <a href="#gisty">Gisty</a>
@@ -844,8 +894,18 @@
       <a href="#about" data-i18n="nav.about">Обо мне</a>
       <a href="#contact" data-i18n="nav.contact">Контакты</a>
     </div>
-    <button type="button" class="to-top" id="to-top" data-i18n-aria="nav.top" aria-label="Наверх">↑</button>
+    <div class="mobile-dock-bar">
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobile-menu-btn"
+        aria-expanded="false"
+        aria-controls="mobile-dock-panel"
+        data-i18n="nav.menu"
+      >Меню</button>
+    </div>
   </nav>
+  <button type="button" class="to-top" id="to-top" data-i18n-aria="nav.top" aria-label="Наверх">↑</button>
 
   <header class="hero" id="top">
     <div class="hero-fill" aria-hidden="true"></div>
@@ -1118,6 +1178,8 @@
         "nav.portraits": "Портреты",
         "nav.about": "Обо мне",
         "nav.contact": "Контакты",
+        "nav.menu": "Меню",
+        "nav.menuClose": "Закрыть",
         "nav.top": "Наверх",
         "hero.h1": "Content Manager & AI Creator",
         "hero.lead": "Текст, голос, motion и визуал для мобильных приложений.",
@@ -1205,6 +1267,8 @@
         "nav.portraits": "Portraits",
         "nav.about": "About",
         "nav.contact": "Contact",
+        "nav.menu": "Menu",
+        "nav.menuClose": "Close",
         "nav.top": "Top",
         "hero.h1": "Content Manager & AI Creator",
         "hero.lead": "Copy, voice, motion, and visuals for mobile apps.",
@@ -1626,26 +1690,36 @@
     rebuildGrids();
     rebuildAudio();
 
-    /* Имя: крупный кегль + scale под ширину экрана */
+    /* Имя: scale только на узких экранах; на ПК — нормальный кегль без обрезки */
     (function fitBrand() {
       const brand = document.getElementById("brand");
       const fit = document.getElementById("brand-fit");
       const copy = fit && fit.closest(".hero-copy");
       if (!brand || !fit || !copy) return;
 
+      const narrow = window.matchMedia("(max-width: 719px)");
       let ticking = false;
+
       function run() {
         brand.style.transform = "none";
         fit.style.height = "auto";
 
-        const available = copy.clientWidth;
+        if (!narrow.matches) return;
+
+        const available = fit.clientWidth || copy.clientWidth;
         if (available <= 0) return;
 
-        const natural = brand.scrollWidth;
-        const scale = natural > 0 ? Math.min(1, available / natural) : 1;
+        const lines = brand.querySelectorAll(".brand-line");
+        const natural = Math.max(
+          brand.scrollWidth,
+          ...Array.from(lines, (el) => el.scrollWidth)
+        );
+        const scale = natural > 0 ? Math.min(1, (available - 1) / natural) : 1;
 
-        brand.style.transform = scale < 0.999 ? `scale(${scale})` : "none";
-        fit.style.height = `${Math.ceil(brand.offsetHeight * scale)}px`;
+        if (scale < 0.999) {
+          brand.style.transform = `scale(${scale})`;
+          fit.style.height = `${Math.ceil(brand.offsetHeight * scale)}px`;
+        }
       }
 
       function schedule() {
@@ -1658,12 +1732,17 @@
       }
 
       run();
-      if (document.fonts && document.fonts.ready) {
+      if (document.fonts) {
         document.fonts.ready.then(schedule).catch(() => {});
+        try { document.fonts.load("800 4rem Syne").then(schedule); } catch (_) {}
       }
+      narrow.addEventListener("change", schedule);
       window.addEventListener("resize", schedule, { passive: true });
       if (window.visualViewport) {
         window.visualViewport.addEventListener("resize", schedule, { passive: true });
+      }
+      if (typeof ResizeObserver !== "undefined") {
+        new ResizeObserver(schedule).observe(copy);
       }
     })();
 
@@ -1685,19 +1764,28 @@
 
     const sideNav = document.getElementById("side-nav");
     const mobileDock = document.getElementById("mobile-dock");
+    const mobilePanel = document.getElementById("mobile-dock-panel");
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
     const toTopBtn = document.getElementById("to-top");
     const heroEl = document.getElementById("top");
     const footerEl = document.getElementById("site-footer");
     const sideLinks = Array.from(sideNav.querySelectorAll('a[href^="#"]')).filter(
       (a) => !a.classList.contains("side-top")
     );
-    const dockLinks = mobileDock
-      ? Array.from(mobileDock.querySelectorAll(".mobile-dock-links a[href^='#']"))
+    const dockLinks = mobilePanel
+      ? Array.from(mobilePanel.querySelectorAll('a[href^="#"]'))
       : [];
     const sectionIds = ["projects", "hitfit", "gisty", "screens", "portraits", "about"];
 
     let pastHero = false;
     let nearFooter = false;
+
+    function setMobileMenu(open) {
+      if (!mobilePanel || !mobileMenuBtn) return;
+      mobilePanel.hidden = !open;
+      mobileMenuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      mobileMenuBtn.textContent = open ? t("nav.menuClose") : t("nav.menu");
+    }
 
     function syncChrome() {
       const showSide = pastHero && !nearFooter;
@@ -1708,11 +1796,40 @@
         const showDock = pastHero && !nearFooter;
         mobileDock.classList.toggle("is-visible", showDock);
         mobileDock.setAttribute("aria-hidden", showDock ? "false" : "true");
+        if (!showDock) setMobileMenu(false);
+      }
+
+      if (toTopBtn) {
+        const showTop = pastHero;
+        toTopBtn.classList.toggle("is-visible", showTop);
+        toTopBtn.setAttribute("aria-hidden", showTop ? "false" : "true");
       }
     }
 
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener("click", () => {
+        const open = mobileMenuBtn.getAttribute("aria-expanded") !== "true";
+        setMobileMenu(open);
+      });
+    }
+
+    dockLinks.forEach((a) => {
+      a.addEventListener("click", () => setMobileMenu(false));
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") setMobileMenu(false);
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!mobileDock || !mobileDock.classList.contains("is-visible")) return;
+      if (mobileMenuBtn.getAttribute("aria-expanded") !== "true") return;
+      if (!mobileDock.contains(e.target)) setMobileMenu(false);
+    });
+
     if (toTopBtn) {
       toTopBtn.addEventListener("click", () => {
+        setMobileMenu(false);
         const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         heroEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
         history.pushState(null, "", "#top");
